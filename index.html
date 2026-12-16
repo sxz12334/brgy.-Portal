@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fictional academic demo of a Barangay Sikat community information portal, with sample services, announcements, and contact details.">
+  <title>Barangay Sikat | Community Information Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Barangay Sikat home">
+        <span class="brand-mark" aria-hidden="true">BS</span>
+        <span class="brand-text">
+          <strong>Barangay Sikat</strong>
+          <small>Community Information Portal</small>
+        </span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-controls="primary-navigation">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/information.html#services">Services</a></li>
+          <li><a href="pages/information.html#announcements">Announcements</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Academic demonstration · Sample information for Aurora City</p>
+          <h1 id="hero-title">Your barangay, one clear place for everything</h1>
+          <p class="lead">Find sample services, announcements, and contact details in one mobile-friendly place.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pages/information.html#services">Browse services</a>
+            <a class="btn btn-ghost" href="pages/contact.html">Contact the office</a>
+          </div>
+        </div>
+        <div class="hero-card" role="note" aria-label="Office hours">
+          <img class="hero-img" src="assets/images/barangay-hall.svg" alt="Illustration of the Barangay Sikat hall." width="480" height="300">
+          <h2 class="hero-card-title">Office hours</h2>
+          <dl class="hours">
+            <dt>Monday &ndash; Friday</dt><dd>8:00 AM &ndash; 5:00 PM</dd>
+            <dt>Saturday</dt><dd>8:00 AM &ndash; 12:00 NN</dd>
+            <dt>Sunday &amp; holidays</dt><dd>Closed</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quick-title">
+      <div class="container">
+        <h2 id="quick-title">Quick access</h2>
+        <p class="section-sub">Common services, one tap away.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Barangay clearance</h3>
+            <p>Request a clearance for employment, business, or school requirements.</p>
+            <a class="card-link" href="pages/information.html#clearance">View requirements</a>
+          </article>
+          <article class="card">
+            <h3>Certificate of residency</h3>
+            <p>Proof of residence for scholarships, permits, and other transactions.</p>
+            <a class="card-link" href="pages/information.html#residency">View requirements</a>
+          </article>
+          <article class="card">
+            <h3>Health &amp; wellness</h3>
+            <p>Free check-ups, vaccination schedules, and the barangay health center.</p>
+            <a class="card-link" href="pages/information.html#health">View schedule</a>
+          </article>
+          <article class="card">
+            <h3>Waste collection</h3>
+            <p>Segregation guide and the weekly collection schedule per zone.</p>
+            <a class="card-link" href="pages/information.html#waste">See schedule</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="news-title">Latest announcements</h2>
+          <a class="text-link" href="pages/information.html#announcements">All announcements</a>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-12-12">Dec 12, 2026</time>
+            <span>Free pet microchipping and anti-rabies clinic on Dec 20 at the community pavilion, 8 AM.</span>
+          </li>
+          <li>
+            <time datetime="2026-12-08">Dec 8, 2026</time>
+            <span>Quarterly residents' assembly on December 18 at the learning center, 6 PM.</span>
+          </li>
+          <li>
+            <time datetime="2026-12-01">Dec 1, 2026</time>
+            <span>Holiday waste collection starts at 6 AM on December 22.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="photo-title">
+      <div class="container">
+        <h2 id="photo-title" class="visually-hidden">Barangay Sikat hall</h2>
+        <figure class="photo-figure">
+          <img src="assets/images/barangay-hall.svg" alt="Illustrated front view of Barangay Sikat hall." width="960" height="600">
+          <figcaption>Barangay Sikat hall, Aurora City, open Monday through Saturday.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title">Barangay at a glance</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">8,420</span><span class="stat-label">Sample resident count</span></div>
+          <div class="stat"><span class="stat-num">10</span><span class="stat-label">Sample zones covered</span></div>
+          <div class="stat"><span class="stat-num">12</span><span class="stat-label">Sample frontline services</span></div>
+          <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Sample emergency contact</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h2 class="footer-title">Barangay Sikat</h2>
+        <p><br>
+        Aurora Avenue, Barangay Sikat, Aurora City<br>
+        Sample emergency contact: <a href="tel:+639181118420">0918 111 8420</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/information.html#services">Services</a></li>
+          <li><a href="pages/information.html#announcements">Announcements</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
